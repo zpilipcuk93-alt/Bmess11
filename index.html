@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>BMess</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#3b82f6">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+</head>
+
+<body>
+
+<!-- AUTH -->
+<div id="auth">
+  <h1>BMess</h1>
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password">
+  <input id="username" placeholder="Username">
+  <button onclick="register()">Register</button>
+  <button onclick="login()">Login</button>
+</div>
+
+<!-- APP -->
+<div id="app">
+  <div id="sidebar">
+    <h3>BMESS</h3>
+    <input id="search" placeholder="Search username..." oninput="searchUsers()">
+    <div id="users"></div>
+
+    <hr>
+    <button onclick="createChannel()">+ Channel</button>
+    <button onclick="createGroup()">+ Group</button>
+    <button onclick="openSettings()">Settings</button>
+  </div>
+
+  <div id="chat">
+    <div id="messages"></div>
+    <div id="input">
+      <input id="msg">
+      <button onclick="send()">Send</button>
+    </div>
+  </div>
+</div>
+
+<script src="supabase.js"></script>
+<script src="app.js"></script>
+
+<script>
+if("serviceWorker" in navigator){
+  navigator.serviceWorker.register("sw.js");
+}
+</script>
+
+</body>
+</html>

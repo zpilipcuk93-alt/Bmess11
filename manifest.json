@@ -1,0 +1,9 @@
+{
+"name":"BMess",
+"short_name":"BMess",
+"start_url":".",
+"display":"standalone",
+"background_color":"#0b0f14",
+"theme_color":"#3b82f6",
+"icons":[{"src":"icon.png","sizes":"192x192","type":"image/png"}]
+}

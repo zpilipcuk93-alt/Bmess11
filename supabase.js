@@ -1,0 +1,3 @@
+const supabaseUrl="https://tyqgipusjuqvfldwqajs.supabase.co";
+const supabaseKey="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InR5cWdpcHVzanVxdmZsZHdxYWpzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzY0MjE1MDIsImV4cCI6MjA5MTk5NzUwMn0.HXCZwGjko6sanM88kD7UQ_WEO5m9dXRcp6r-_FNTMTw";
+const sb=supabase.createClient(supabaseUrl,supabaseKey);
